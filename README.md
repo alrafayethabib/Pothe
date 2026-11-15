@@ -121,10 +121,10 @@ A comprehensive web dashboard empowering **System Admins**, **Bus Owners**, and 
 | :--- | :--- | :--- |
 | **Language** | JavaScript / TypeScript, SQL | Unified full-stack development and relational data queries |
 | **Frontend** | React (PWA), Tailwind CSS | Responsive Progressive Web App optimized for mobile & desktop |
-| **Backend** | Node.js, Express.js | RESTful API for auth, checker entries, position estimation & reports |
+| **Backend** | Django | RESTful API for auth, checker entries, position estimation & reports |
 | **Database** | PostgreSQL + **PostGIS** | Relational storage with geospatial queries for checkpoint geofencing |
 | **Caching** | Redis | Caching Google Maps traffic data and live bus position predictions |
-| **Maps & Traffic** | Google Maps Platform | Maps JavaScript API, Directions API & Distance Matrix for live ETA |
+| **Maps & Traffic** | OpenStreetMap | Maps JavaScript API, Directions API & Distance Matrix for live ETA |
 | **Notifications** | Firebase Cloud Messaging (FCM) & SMS Gateway | Push notifications for approaching buses and OTP verification |
 | **Testing** | Jest, Postman, Cypress | Unit testing, API validation, and end-to-end (E2E) testing |
 | **Design** | Figma, draw.io | UI/UX prototyping, Use Case, ER, and system architecture modeling |
