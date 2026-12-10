@@ -1,0 +1,76 @@
+{
+  "project_info": {
+    "project_number": "755501186447",
+    "project_id": "pothe-b4bb2",
+    "storage_bucket": "pothe-b4bb2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:755501186447:android:f2c190d1205b587f711ffa",
+        "android_client_info": {
+          "package_name": "com.pothe.checker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "755501186447-jrl501j36faupm2me2gie2psno72bb1k.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMznPCr8rutYdsgDn1yky3D4XZapB8yTY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "755501186447-jrl501j36faupm2me2gie2psno72bb1k.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:755501186447:android:70b613a201becd0f711ffa",
+        "android_client_info": {
+          "package_name": "com.pothe.passenger"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "755501186447-6ap9mid8ie9on2fqbhh0humt8otgbd25.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.pothe.passenger",
+            "certificate_hash": "2f5d2e31c244a2fd9dbcef8b501f142926b8e7c3"
+          }
+        },
+        {
+          "client_id": "755501186447-jrl501j36faupm2me2gie2psno72bb1k.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMznPCr8rutYdsgDn1yky3D4XZapB8yTY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "755501186447-jrl501j36faupm2me2gie2psno72bb1k.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
